@@ -1,4 +1,4 @@
-Welcome to the angular2-todo-app wiki!
+# Welcome to the angular2-todo-app wiki!
 
 ## How to start
  * npm install
@@ -12,3 +12,4 @@ Welcome to the angular2-todo-app wiki!
 
 Run below command:
 * ng github-pages:deploy 
+* https://roopkt.github.io//todo-app//
