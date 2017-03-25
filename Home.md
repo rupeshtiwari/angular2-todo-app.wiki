@@ -29,3 +29,9 @@ My app is deployed to below url
 
  https://roopkt.github.io//todo-app//
 
+## Some Angular CLI
+```
+$ ng generate service todo
+$ ng generate component todo-list-header
+```
+
