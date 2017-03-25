@@ -18,7 +18,10 @@ npm install -g @angular/cli@latest
 ## Deploy to github page
 
 Run below command:
-* ng github-pages:deploy 
- 
+```
+ng github-pages:deploy 
+```
 My app is deployed to below url
-* https://roopkt.github.io//todo-app//
+```
+ https://roopkt.github.io//todo-app//
+```
