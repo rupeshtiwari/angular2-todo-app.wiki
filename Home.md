@@ -1,8 +1,5 @@
 # Welcome to the angular2-todo-app wiki!
 
-## How to install 
- * npm install
- 
 ## Clean Install Angular CLI
 ```CLI
 npm uninstall -g @angular/cli angular-cli
