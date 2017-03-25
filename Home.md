@@ -4,6 +4,10 @@ Welcome to the angular2-todo-app wiki!
  * npm install
  * ng serve
 
+## How to run tests
+
+ * ng test 
+
 ## deploy to github page
 
 Run below command:
