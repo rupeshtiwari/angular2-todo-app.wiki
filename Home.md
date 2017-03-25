@@ -10,7 +10,14 @@ npm cache clean
 npm install -g @angular/cli@latest
 ```
 ## How to run app
- * ng serve
+```
+git clone https://github.com/roopkt/angular2-todo-app
+cd angular-todo-app
+npm install
+ng serve
+``` 
+Navigate to http://localhost:4200/
+
 
 ## How to run tests
  * ng test 
