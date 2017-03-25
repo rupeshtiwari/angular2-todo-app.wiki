@@ -1,5 +1,8 @@
 # Welcome to the angular2-todo-app wiki!
 
+## Reference
+* https://www.sitepoint.com/understanding-component-architecture-angular/
+
 ## Clean Install Angular CLI
 ```CLI
 npm uninstall -g @angular/cli angular-cli
