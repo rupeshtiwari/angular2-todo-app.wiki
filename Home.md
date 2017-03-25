@@ -8,7 +8,7 @@
 
  * ng test 
 
-## deploy to github page
+## Deploy to github page
 
 Run below command:
 * ng github-pages:deploy 
