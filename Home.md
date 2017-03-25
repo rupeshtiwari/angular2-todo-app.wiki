@@ -4,6 +4,14 @@
  * npm install
  * ng serve
 
+## Clean Install Angular CLI
+```CLI
+npm uninstall -g @angular/cli angular-cli
+npm cache clean
+npm install -g @angular/cli@latest
+
+```
+
 ## How to run tests
 
  * ng test 
