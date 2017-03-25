@@ -1,19 +1,18 @@
 # Welcome to the angular2-todo-app wiki!
 
-## How to start
+## How to install 
  * npm install
- * ng serve
-
+ 
 ## Clean Install Angular CLI
 ```CLI
 npm uninstall -g @angular/cli angular-cli
 npm cache clean
 npm install -g @angular/cli@latest
-
 ```
+## How to run app
+ * ng serve
 
 ## How to run tests
-
  * ng test 
 
 ## Deploy to github page
