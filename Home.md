@@ -25,7 +25,9 @@ Navigate to http://localhost:4200/
 ## Deploy to github page
 
 https://github.com/angular-buch/angular-cli-ghpages
+
 My app is deployed to below url
+
 https://roopkt.github.io//todo-app//
 
 ## Some Angular CLI
