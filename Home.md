@@ -24,6 +24,14 @@ Navigate to http://localhost:4200/
 
 ## Deploy to github page
 
+First run below command to install github cli
+```
+npm i -g angular-cli-ghpages
+```
+Execute `angular-cli-ghpages` in order to deploy the project
+
+For more detail please go to this link
+
 https://github.com/angular-buch/angular-cli-ghpages
 
 My app is deployed to below url
