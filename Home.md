@@ -37,4 +37,8 @@ My app is deployed to below url
 $ ng generate service todo
 $ ng generate component todo-list-header
 ```
-
+## Some git commands
+ * to publish code
+ ``` 
+ git push
+```
