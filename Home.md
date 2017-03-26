@@ -24,13 +24,9 @@ Navigate to http://localhost:4200/
 
 ## Deploy to github page
 
-Run below command
-```
-ng github-pages:deploy 
-```
+https://github.com/angular-buch/angular-cli-ghpages
 My app is deployed to below url
-
- https://roopkt.github.io//todo-app//
+https://roopkt.github.io//todo-app//
 
 ## Some Angular CLI
 ```
@@ -38,7 +34,7 @@ $ ng generate service todo
 $ ng generate component todo-list-header
 ```
 ## Some git commands
- * to publish code
+ * to publish code in github
  ``` 
  git push
 ```
