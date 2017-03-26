@@ -36,8 +36,7 @@ https://github.com/angular-buch/angular-cli-ghpages
 
 My app is deployed to below url
 
-https://roopkt.github.io//todo-app//
-
+https://roopkt.github.io/angular2-todo-app/
 ## Some Angular CLI
 ```
 $ ng generate service todo
